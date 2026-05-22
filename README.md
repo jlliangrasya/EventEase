@@ -1,4 +1,4 @@
-# EventEase — Project Documentation
+# EasyEvents — Project Documentation
 
 > **A dual-portal event planning platform for the Philippine market**, serving both event clients (couples, debutantes, families) and suppliers (photographers, caterers, florists, venues). Built as a React SPA with a theming engine, marketplace, and operational tools for both sides of the market.
 
